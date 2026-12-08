@@ -72,7 +72,7 @@ Axiom is a log management, event data, and observability platform that ingests, 
 
 Everything profiled for Axiom is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/axiom-co/](https://apis.io/providers/axiom-co/)** — or go straight to one of the APIs or properties below.
 
-### APIs (19)
+### APIs (24)
 
 - [Axiom Annotations API](https://apis.io/apis/axiom-co/axiom-co-annotations-api/) — Mark deployments, incidents, and events on charts.
 - [Axiom Dashboards API](https://apis.io/apis/axiom-co/axiom-co-dashboards-api/) — Collections of charts and visualizations.
@@ -93,6 +93,11 @@ Everything profiled for Axiom is published on APIs.io rather than in this reposi
 - [Axiom Roles API](https://apis.io/apis/axiom-co/axiom-co-roles-api/) — The Roles API from Axiom — 2 operation(s) for roles.
 - [Axiom Views API](https://apis.io/apis/axiom-co/axiom-co-views-api/) — The Views API from Axiom — 2 operation(s) for views.
 - [Axiom MCP Server](https://apis.io/apis/axiom-co/axiom-co-mcp-server/) — Axiom's hosted remote Model Context Protocol server (HTTP transport) at mcp.axiom.co, OAuth-protected per RFC 9728, for querying datasets with APL from agents.
+- [Axiom Labels API](https://apis.io/apis/axiom-co/axiom-co-labels-api/) — The labels API from Axiom — 3 operation(s) for labels.
+- [Axiom Orgs API](https://apis.io/apis/axiom-co/axiom-co-orgs-api/) — The orgs API from Axiom — 3 operation(s) for orgs.
+- [Axiom Rbac API](https://apis.io/apis/axiom-co/axiom-co-rbac-api/) — The rbac API from Axiom — 4 operation(s) for rbac.
+- [Axiom Starred API](https://apis.io/apis/axiom-co/axiom-co-starred-api/) — The starred API from Axiom — 2 operation(s) for starred.
+- [Axiom Vfields API](https://apis.io/apis/axiom-co/axiom-co-vfields-api/) — The vfields API from Axiom — 2 operation(s) for vfields.
 
 ### Published properties
 
@@ -114,36 +119,44 @@ Individual events and webhooks the provider emits.
 
 Model Context Protocol servers that expose the API to agents.
 
-- [Moved to axiom-co](https://apis.io/servers/axiom-co/axiom/)
+- [axiom](https://apis.io/servers/axiom-co/axiom/)
 
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Axiom Co Agentic Access](https://apis.io/agentic-access/axiom-co/axiom-co-agentic-access/)
+- [Axiom Agentic Access](https://apis.io/agentic-access/axiom-co/axiom-co-agentic-access/)
 
-#### JSON Schema (18)
+#### JSON Schema (40)
 
 The data models the API reads and writes.
 
+- [AlertHistory](https://apis.io/schemas/axiom-co/axiom-co-alert-history/)
 - [Annotation](https://apis.io/schemas/axiom-co/axiom-co-annotation/)
 - [AplQueryRequest](https://apis.io/schemas/axiom-co/axiom-co-apl-query-request/)
 - [Dashboard](https://apis.io/schemas/axiom-co/axiom-co-dashboard/)
+- [DashboardResource](https://apis.io/schemas/axiom-co/axiom-co-dashboard-resource/)
 - [Dataset](https://apis.io/schemas/axiom-co/axiom-co-dataset/)
 - [DatasetCreateRequest](https://apis.io/schemas/axiom-co/axiom-co-dataset-create-request/)
 - [DatasetUpdateRequest](https://apis.io/schemas/axiom-co/axiom-co-dataset-update-request/)
 - [Field](https://apis.io/schemas/axiom-co/axiom-co-field/)
+- [Group](https://apis.io/schemas/axiom-co/axiom-co-group/)
+- [GroupWithID](https://apis.io/schemas/axiom-co/axiom-co-group-with-id/)
 - [IngestStatus](https://apis.io/schemas/axiom-co/axiom-co-ingest-status/)
+- [LabelAssignmentResult](https://apis.io/schemas/axiom-co/axiom-co-label-assignment-result/)
+- [LabelAssignmentsReplace](https://apis.io/schemas/axiom-co/axiom-co-label-assignments-replace/)
+- [LabelDetails](https://apis.io/schemas/axiom-co/axiom-co-label-details/)
+- [LabelSummary](https://apis.io/schemas/axiom-co/axiom-co-label-summary/)
+- [LabelUpdate](https://apis.io/schemas/axiom-co/axiom-co-label-update/)
 - [Monitor](https://apis.io/schemas/axiom-co/axiom-co-monitor/)
+- [MonitorWithId](https://apis.io/schemas/axiom-co/axiom-co-monitor-with-id/)
+- [NewAnnotation](https://apis.io/schemas/axiom-co/axiom-co-new-annotation/)
+- [NewLabel](https://apis.io/schemas/axiom-co/axiom-co-new-label/)
 - [Notifier](https://apis.io/schemas/axiom-co/axiom-co-notifier/)
+- [Org](https://apis.io/schemas/axiom-co/axiom-co-org/)
 - [Organization](https://apis.io/schemas/axiom-co/axiom-co-organization/)
-- [QueryResult](https://apis.io/schemas/axiom-co/axiom-co-query-result/)
-- [StarredQuery](https://apis.io/schemas/axiom-co/axiom-co-starred-query/)
-- [Token](https://apis.io/schemas/axiom-co/axiom-co-token/)
-- [TokenCreateRequest](https://apis.io/schemas/axiom-co/axiom-co-token-create-request/)
-- [TokenCreated](https://apis.io/schemas/axiom-co/axiom-co-token-created/)
-- [User](https://apis.io/schemas/axiom-co/axiom-co-user/)
-- [VirtualField](https://apis.io/schemas/axiom-co/axiom-co-virtual-field/)
+- [PostOrg](https://apis.io/schemas/axiom-co/axiom-co-post-org/)
+- …and 15 more published on APIs.io
 
 #### JSON-LD (1)
 
@@ -170,36 +183,66 @@ Postman and Open Collection request collections.
 - [Axiom Annotations Users API](https://apis.io/collections/axiom-co/open-axiom-co-users-api/)
 - [Axiom Annotations Virtual Fields API](https://apis.io/collections/axiom-co/open-axiom-co-virtual-fields-api/)
 
+#### Overlays (18)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Axiom Annotations Api Phrasing Overlay](https://apis.io/overlays/axiom-co/axiom-co-annotations-api-phrasing-overlay/)
+- [Axiom Dashboards Api Phrasing Overlay](https://apis.io/overlays/axiom-co/axiom-co-dashboards-api-phrasing-overlay/)
+- [Axiom Datasets Api Phrasing Overlay](https://apis.io/overlays/axiom-co/axiom-co-datasets-api-phrasing-overlay/)
+- [Axiom Edge Api Phrasing Overlay](https://apis.io/overlays/axiom-co/axiom-co-edge-api-phrasing-overlay/)
+- [Axiom Fields Api Phrasing Overlay](https://apis.io/overlays/axiom-co/axiom-co-fields-api-phrasing-overlay/)
+- [Axiom Groups Api Phrasing Overlay](https://apis.io/overlays/axiom-co/axiom-co-groups-api-phrasing-overlay/)
+- [Axiom Ingest Api Phrasing Overlay](https://apis.io/overlays/axiom-co/axiom-co-ingest-api-phrasing-overlay/)
+- [Axiom Mapfields Api Phrasing Overlay](https://apis.io/overlays/axiom-co/axiom-co-mapfields-api-phrasing-overlay/)
+- [Axiom Monitors Api Phrasing Overlay](https://apis.io/overlays/axiom-co/axiom-co-monitors-api-phrasing-overlay/)
+- [Axiom Notifiers Api Phrasing Overlay](https://apis.io/overlays/axiom-co/axiom-co-notifiers-api-phrasing-overlay/)
+- [Axiom Organizations Api Phrasing Overlay](https://apis.io/overlays/axiom-co/axiom-co-organizations-api-phrasing-overlay/)
+- [Axiom Query Api Phrasing Overlay](https://apis.io/overlays/axiom-co/axiom-co-query-api-phrasing-overlay/)
+- [Axiom Roles Api Phrasing Overlay](https://apis.io/overlays/axiom-co/axiom-co-roles-api-phrasing-overlay/)
+- [Axiom Starred Queries Api Phrasing Overlay](https://apis.io/overlays/axiom-co/axiom-co-starred-queries-api-phrasing-overlay/)
+- [Axiom Tokens Api Phrasing Overlay](https://apis.io/overlays/axiom-co/axiom-co-tokens-api-phrasing-overlay/)
+- [Axiom Users Api Phrasing Overlay](https://apis.io/overlays/axiom-co/axiom-co-users-api-phrasing-overlay/)
+- [Axiom Views Api Phrasing Overlay](https://apis.io/overlays/axiom-co/axiom-co-views-api-phrasing-overlay/)
+- [Axiom Virtual Fields Api Phrasing Overlay](https://apis.io/overlays/axiom-co/axiom-co-virtual-fields-api-phrasing-overlay/)
+
 #### Governance rules (1)
 
 Spectral rulesets for the provider's contracts.
 
 - [Axiom API Rules](https://apis.io/rules/axiom-co/axiom-co-rules/)
 
-#### Security (2)
+#### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Axiom Co Authentication](https://apis.io/security/axiom-co/axiom-co-authentication/)
-- [Axiom Co Domain Security](https://apis.io/security/axiom-co/axiom-co-domain-security/)
+- [Axiom Authentication](https://apis.io/security/axiom-co/axiom-co-authentication/)
+- [Axiom Domain Security](https://apis.io/security/axiom-co/axiom-co-domain-security/)
+- [Axiom Vulnerability Disclosure](https://apis.io/security/axiom-co/axiom-co-vulnerability-disclosure/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [Axiom Scopes](https://apis.io/scopes/axiom-co/axiom-co-scopes/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Axiom Co Plans Pricing](https://apis.io/plans/axiom-co/axiom-co-plans-pricing/)
+- [Axiom Plans Pricing](https://apis.io/plans/axiom-co/axiom-co-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Axiom Co Rate Limits](https://apis.io/rate-limits/axiom-co/axiom-co-rate-limits/)
+- [Axiom Rate Limits](https://apis.io/rate-limits/axiom-co/axiom-co-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Axiom Co Finops](https://apis.io/finops/axiom-co/axiom-co-finops/)
+- [Axiom Finops](https://apis.io/finops/axiom-co/axiom-co-finops/)
 
 ## Where to find this API
 
@@ -207,23 +250,32 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://axiom.co/)
 - [Documentation](https://axiom.co/docs)
+- [Getting started](https://axiom.co/docs/getting-started)
+- [API reference](https://axiom.co/docs/reference/edge-deployments)
+- [Pricing](https://axiom.co/pricing)
+- [Support](https://axiom.co/support)
+- [Changelog](https://axiom.co/changelog)
 - [Blog](https://axiom.co/blog/feed.xml)
+- [Security](https://axiom.co/security)
+- [Terms of service](https://axiom.co/terms)
+- [Privacy policy](https://axiom.co/privacy)
 - [GitHub](https://github.com/axiomhq)
+- [Status](https://status.axiom.co)
 
 ## API Evangelist rating
 
-**Kin Score 37.7** — thin · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 37.7** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 68.3 |
-| Contract quality | 69.3 |
+| Discoverability | 75.0 |
+| Contract quality | 71.0 |
 | Contract governance | 19.7 |
-| Operational transparency | 18.4 |
+| Operational transparency | 19.0 |
 | Developer ergonomics | 38.6 |
-| Access clarity | 7.9 |
+| Access clarity | 6.4 |
 
-**Agent readiness 41.8** — agent-ready (gated down from agent-native)
+**Agent readiness 48.0** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -233,10 +285,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | verified |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | derived (partial credit) |
-| OpenAPI Examples | partial |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | verified |
-| Event Surface Described | derived (partial credit) |
+| Event Surface Described | verified |
 | Agent Skills | unknown |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -248,8 +300,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 16.7** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 10.8** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/axiom-co/](https://apis.io/providers/axiom-co/).
 
